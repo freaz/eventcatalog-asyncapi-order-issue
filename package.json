@@ -11,7 +11,7 @@
     "test": "echo \"Error: no test specified\" && exit 1"
   },
   "dependencies": {
-    "@eventcatalog/core": "2.65.3",
-    "@eventcatalog/generator-asyncapi": "5.1.6"
+    "@eventcatalog/core": "^2.65.3",
+    "@eventcatalog/generator-asyncapi": "^5.1.6"
   }
 }

@@ -1,0 +1,24 @@
+{
+  "type": "object",
+  "properties": {
+    "fullName": {
+      "description": "The full name of the user.",
+      "type": "string",
+      "example": "John Doe",
+      "x-parser-schema-id": "<anonymous-schema-2>"
+    },
+    "email": {
+      "description": "User's email address.",
+      "type": "string",
+      "format": "email",
+      "example": "john.doe@example.com",
+      "x-parser-schema-id": "<anonymous-schema-3>"
+    }
+  },
+  "required": [
+    "fullName",
+    "email"
+  ],
+  "additionalProperties": false,
+  "x-parser-schema-id": "<anonymous-schema-1>"
+}
